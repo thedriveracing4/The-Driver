@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JSFiddle gwdb4chL</title>
+
+  <style>
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Driver</title>
+<style>
+  body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: black;
+    color: white;
+  }
+
+  /* Tous les textes par défaut en blanc */
+  * {
+    color: white !important;
+  }
+
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    z-index: 100;
+  }
+
+  header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+  }
+
+  header nav a.active {
+    background: white;
+    color: black !important;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+  }
+
+  main {
+    padding-top: 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  section {
+    display: none;
+    padding: 2rem 1rem;
+  }
+
+  section.active {
+    display: block;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+
+  p {
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .card {
+    border: 1px solid white;
+    padding: 1rem;
+    border-radius: 5px;
+    background-color: #111;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    border-color: #ff0000;
+    background-color: #222;
+    transform: translateY(-5px);
+  }
+
+  a.red {
+    color: #ff0000 !important;
+    text-decoration: underline;
+    margin-right: 0.5rem;
+    display: inline-block;
+    margin-top: 0.5rem;
+  }
+
+  /* --- Page d'accueil --- */
+  #home {
+    background-color: black;
+    padding: 6rem 1rem;
+    text-align: center;
+  }
+
+  #home h1 {
+    color: #ff0000 !important;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  #home p {
+    color: white;
+    max-width: 800px;
+    margin: 1rem auto;
+    line-height: 1.8;
+  }
+
+  strong {
+    color: #ff0000;
+  }
+
+  @media (max-width: 768px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">The Driver</div>
+  <nav>
+    <a href="#home" class="active" onclick="showSection('home')">Accueil</a>
+    <a href="#pilotage" onclick="showSection('pilotage')">Coaching Pilotage</a>
+    <a href="#physique" onclick="showSection('physique')">Coaching Physique</a>
+    <a href="#management" onclick="showSection('management')">Management</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Accueil -->
+  <section id="home" class="active">
+    <h1>Bienvenue sur The Driver</h1>
+    <p>
+      Bienvenue chez <strong>The Driver</strong>, où votre passion pour le karting devient performance.
+      Notre équipe vous accompagne pour progresser sur piste, améliorer votre condition physique et gérer votre carrière de pilote.
+    </p>
+  </section>
+
+  <!-- Coaching Pilotage -->
+  <section id="pilotage">
+    <h1>Coaching Pilotage</h1>
+    <div class="grid">
+      <div class="card">
+        <h2>Raphael</h2>
+        <p>Pilote de kart KZ, expérience en compétitions nationales et internationales. Approche technique et data-driven pour optimiser trajectoires et freinage.</p>
+      </div>
+      <div class="card">
+        <p>Contact :</p>
+        <a href="mailto:raphaelswisscoaching@gmail.com" class="red">Email</a>
+        <a href="https://www.instagram.com/r_swiss_c/" target="_blank" class="red">Instagram</a>
+      </div>
+      <div class="card">
+        <a href="#prog-pilotage" class="red">Voir sa progression</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coaching Physique -->
+  <section id="physique">
+    <h1>Coaching Physique</h1>
+    <div class="grid">
+      <div class="card">
+        <h2>Anthony</h2>
+        <p>Préparateur physique spécialisé motorsport : force, endurance, mobilité et prévention des blessures.</p>
+      </div>
+      <div class="card">
+        <p>Contact :</p>
+        <a href="https://www.instagram.com/antho.coaching01/" target="_blank" class="red">Instagram</a>
+      </div>
+      <div class="card">
+        <a href="#prog-physique" class="red">Voir sa progression</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Management -->
+  <section id="management">
+    <h1>Management Pilote</h1>
+    <div class="grid">
+      <div class="card">
+        <h2>Natacha</h2>
+        <p>Gestion de carrière, relations sponsors, communication, et planification de saison.</p>
+      </div>
+      <div class="card">
+        <p>Contact :</p>
+        <a href="mailto:nrk.experience@gmail.com" class="red">Email</a>
+        <a href="https://www.instagram.com/nrk_experience/" target="_blank" class="red">Instagram</a>
+      </div>
+      <div class="card">
+        <a href="https://gamma.app/folders/the-driver-dossier-sponsoring-lb5d4rc2ldcwccy" target="_blank" class="red">Voir les dossiers sponsors</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+function showSection(id) {
+  document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('header nav a').forEach(a => a.classList.remove('active'));
+  document.querySelector('header nav a[href="#'+id+'"]').classList.add('active');
+}
+</script>
+
+</body>
+</html>
+
+
+  </style>
+
+  
+</head>
+<body>
+  
+
+  <script>
+    
+  </script>
+</body>
+</html>
